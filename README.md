@@ -1,4 +1,31 @@
-## Hi there 👋
+# Hi, I'm Manoj Kumar 👋
+
+## About Me
+I am a Computer Science student passionate about software development and database management.
+
+I have skills in:
+- Python
+- MySQL
+- SQL
+- DBMS
+- HTML, CSS
+- GitHub
+
+I am currently seeking entry-level opportunities in Software Development and IT Support.
+
+## My Projects
+- Library Management System (Python)
+- Quiz Application (Python)
+- Python Programs
+
+## GitHub Profile
+https://github.com/manojkumar-dev06
+
+## Contact Me
+Email: manoj03557@gmail.com
+
+## Career Objective
+To start my career as a Software Developer and grow my technical skills while contributing to the organization.
 
 <!--
 **manojkumar-dev06/manojkumar-dev06** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
