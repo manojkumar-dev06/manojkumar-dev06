@@ -7,8 +7,8 @@ I have skills in:
 - Python
 - MySQL
 - SQL
-- DBMS
-- HTML, CSS
+- DBMS basics
+- HTML, CSS, JavaScript 
 - GitHub
 
 I am currently seeking entry-level opportunities in Software Development and IT Support.
