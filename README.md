@@ -17,6 +17,8 @@ I am currently seeking entry-level opportunities in Software Development and IT 
 - Library Management System (Python)
 - Quiz Application (Python)
 - Python Programs
+- Employee management system (MySQL)
+- my-portfolio (Html,css)
 
 ## GitHub Profile
 https://github.com/manojkumar-dev06
