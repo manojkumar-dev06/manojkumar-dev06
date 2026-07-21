@@ -1,45 +1,41 @@
 # Hi, I'm Manoj Kumar 👋
 
-## About Me
-I am a Computer Science student passionate about software development and database management.
+## 🚀 About Me
 
-I have skills in:
-- Python
-- MySQL
-- SQL
-- DBMS basics
-- HTML, CSS, JavaScript 
-- GitHub
+I'm a Computer Science Engineering graduate and an aspiring **Python Full Stack Developer** passionate about building responsive web applications and solving real-world problems through clean, efficient code.
 
-I am currently seeking entry-level opportunities in Software Development and IT Support.
+I enjoy working with modern web technologies and continuously improving my development skills by building practical projects.
 
-## My Projects
-- Library Management System (Python)
-- Quiz Application (Python)
-- Python Programs
-- Employee management system (MySQL)
-- my-portfolio (Html,css)
+## 💻 Tech Stack
 
-## GitHub Profile
-https://github.com/manojkumar-dev06
+* **Languages:** Python, SQL, JavaScript
+* **Frameworks:** Django, React.js, Node.js, Express.js
+* **Web Technologies:** HTML5, CSS3, REST APIs
+* **Databases:** MySQL, MongoDB, SQLite
+* **Tools:** Git, GitHub, VS Code, Postman
+* **Core Concepts:** OOP, DBMS, CRUD Operations, MVC Architecture
 
-## Contact Me
-Email: manoj03557@gmail.com
+## 📂 Projects
 
-## Career Objective
-To start my career as a Software Developer and grow my technical skills while contributing to the organization.
+* 🎵 **Media Management System** – Django-based web application with authentication and CRUD functionality.
+* 💪 **Fitness Tracker** – Full-stack MERN application for tracking workouts and fitness data.
+* 🌐 **Portfolio Website** – Responsive portfolio showcasing my projects, skills, certifications, and resume.
+* 🏢 **Employee Management System** – Database management project using MySQL.
 
-<!--
-**manojkumar-dev06/manojkumar-dev06** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## 🌱 Currently Learning
 
-Here are some ideas to get you started:
+* Advanced Django
+* React.js
+* REST API Development
+* Full Stack Web Development
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🎯 Career Objective
+
+To begin my career as a Software Developer where I can apply my technical knowledge, contribute to impactful projects, and continue learning modern software development technologies.
+
+## 📫 Connect with Me
+
+* 📧 Email: **[manoj03557@gmail.com](mailto:manoj03557@gmail.com)**
+* 💻 GitHub: **https://github.com/manojkumar-dev06**
+
+⭐ Feel free to explore my repositories and connect with me!
