@@ -9,7 +9,7 @@ I enjoy working with modern web technologies and continuously improving my devel
 ## 💻 Tech Stack
 
 * **Languages:** Python, SQL, JavaScript
-* **Frameworks:** Django, React.js, Node.js, Express.js
+* **Frameworks:** Django, React.js, Node.js
 * **Web Technologies:** HTML5, CSS3, REST APIs
 * **Databases:** MySQL, MongoDB, SQLite
 * **Tools:** Git, GitHub, VS Code, Postman
